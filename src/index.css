@@ -1,0 +1,15 @@
+/* basic global styles */
+body {
+  background: #f8fafc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 0;
+}
+
+/* small card tweak */
+.movie-card {
+  transition: transform .12s ease;
+}
+.movie-card:hover {
+  transform: translateY(-4px);
+}
